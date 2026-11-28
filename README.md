@@ -3,7 +3,7 @@
 Website tĩnh (HTML/CSS/JS + JSON). Không cần server riêng, không cần API key, không phụ thuộc dịch vụ trả phí.
 
 ## Chức năng
-Tổng quan · Ngân hàng câu hỏi (lọc, tìm kiếm, xem đáp án) · Luyện tập (theo chương, chủ đề, nguồn, độ khó, trộn ngẫu nhiên, hiện đáp án và giải thích sau khi trả lời) · Thi thử 3 đề × 50 câu (đồng hồ chỉnh được, bảng điều hướng, đánh dấu, đổi đáp án trước khi nộp, chấm tự động, xem lại, phân tích theo chương) · Flashcard (lật thẻ, Đã nhớ/Chưa nhớ) · Câu sai (tự lưu, làm lại, lọc chương, xóa khi đã nắm, đếm số lần sai) · Thống kê · Cài đặt (xuất CSV câu hỏi, xuất/nhập JSON tiến độ có kiểm tra dữ liệu, xóa tiến độ).
+Tổng quan · Ngân hàng câu hỏi (lọc, tìm kiếm, xem đáp án) · Luyện tập (theo chương, chủ đề, nguồn, độ khó, trộn ngẫu nhiên, hiện đáp án và giải thích sau khi trả lời) · Thi thử: đề dự đoán 50 câu + 20 câu bổ sung (đồng hồ chỉnh được, bảng điều hướng, đánh dấu, đổi đáp án trước khi nộp, chấm tự động, xem lại, phân tích theo chương) · Flashcard (lật thẻ, Đã nhớ/Chưa nhớ) · Câu sai (tự lưu, làm lại, lọc chương, xóa khi đã nắm, đếm số lần sai) · Thống kê · Cài đặt (xuất CSV câu hỏi, xuất/nhập JSON tiến độ có kiểm tra dữ liệu, xóa tiến độ).
 
 Tiến độ lưu bằng LocalStorage của trình duyệt (mỗi thiết bị một bản; dùng Xuất/Nhập JSON để chuyển máy).
 

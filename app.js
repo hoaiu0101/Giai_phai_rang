@@ -1,8 +1,8 @@
 /* Giải phẫu răng – Hệ thống ôn thi. Không cần server, không cần API key. */
 'use strict';
 const STORE_KEY = 'gpr_exam_system_v1';
-const SRC_LABEL = { LECTURER_ORIGINAL: 'Giảng viên', STUDY_GUIDE_DERIVED: 'Study Guide', EXTENDED: 'Mở rộng' };
-const SRC_CLS = { LECTURER_ORIGINAL: 'src-L', STUDY_GUIDE_DERIVED: 'src-S', EXTENDED: 'src-E' };
+const SRC_LABEL = { LECTURER_ORIGINAL: 'Giảng viên', STUDY_GUIDE_DERIVED: 'Study Guide', EXTENDED: 'Mở rộng', PREDICTED: 'Đề dự đoán' };
+const SRC_CLS = { LECTURER_ORIGINAL: 'src-L', STUDY_GUIDE_DERIVED: 'src-S', EXTENDED: 'src-E', PREDICTED: 'src-S' };
 const DIFF_LABEL = { easy: 'Dễ', medium: 'Trung bình', hard: 'Khó' };
 const TABS = [
   ['dashboard', '🏠', 'Tổng quan'], ['bank', '📚', 'Câu hỏi'], ['practice', '✏️', 'Luyện'],
@@ -205,7 +205,7 @@ function vMock() {
   if (S.lastResult) return vExamResult(S.lastResult);
   return `<h2>Thi thử</h2>
   <div class="card"><div class="row"><label class="f">Thời gian (phút)<input type="number" id="mk-min" min="5" max="180" value="${S.settings.examMinutes}"></label>
-    <label class="f">Hiển thị<select id="mk-one"><option value="1" ${S.settings.examOnePerPage ? 'selected' : ''}>Từng câu</option><option value="0" ${!S.settings.examOnePerPage ? 'selected' : ''}>Toàn bộ 50 câu</option></select></label></div>
+    <label class="f">Hiển thị<select id="mk-one"><option value="1" ${S.settings.examOnePerPage ? 'selected' : ''}>Từng câu</option><option value="0" ${!S.settings.examOnePerPage ? 'selected' : ''}>Toàn bộ đề</option></select></label></div>
     <p class="muted" style="margin-bottom:0">Đáp án không hiện trong lúc làm bài. Câu có nhãn ⚠ là câu gốc giảng viên đang chờ xác nhận đáp án.</p></div>
   ${S.examInProgress ? `<div class="card" style="border-color:var(--warn)"><b>Bạn có bài thi chưa nộp:</b> ${esc(S.examInProgress.title)}<div class="row" style="margin-top:8px"><button class="btn pri" data-act="exam-resume">Tiếp tục</button><button class="btn" data-act="exam-discard">Hủy bài này</button></div></div>` : ''}
   ${MOCKS.map(m => {
